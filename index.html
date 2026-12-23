@@ -604,18 +604,47 @@ main section, .day, footer {
         margin: 16px auto 0;
     }
 }
+/* ===== ACCOMMODATION NAVIGATION ===== */
+
+/* Highlight the booking link */
+nav .booking-link {
+    font-weight: 700;
+    color: #304C6B;
+}
+
+/* Prevent the navigation bar from covering the heading */
+#booking {
+    scroll-margin-top: 100px;
+}
+
+/* Show both booking and RSVP links on mobile */
+@media (max-width: 760px) {
+    nav .links a.booking-link {
+        display: inline-block;
+    }
+
+    nav .links {
+        align-items: center;
+        gap: 20px;
+    }
+
+    nav .booking-link {
+        white-space: nowrap;
+    }
+}
   </style>
 </head>
 <body>
-  <nav>
+<nav>
     <a class="mark" href="#top">E+J</a>
     <div class="links">
       <a href="#weekend">The Programme</a>
       <a href="#travel">How to get there</a>
       <a href="#faq">FAQ</a>
+      <a class="booking-link" href="#booking">Book your stay</a>
       <a href="#rsvp">RSVP</a>
     </div>
-  </nav>
+</nav>
 
   <main id="top">
 <section class="hero">
@@ -739,9 +768,15 @@ main section, .day, footer {
             <p>Alternative Airports: Palermo (2,5 hours) and Comiso (1,5 hours, very small).</p>
             <p>Let us know in the RSVP, if you are interested in shared transport, and when.</p>
           </article>
-          <article class="card reveal">
-            <div class="eyebrow">02 · The Venue</div>
-            <h3>Agriresort Leano</h3>
+          <article class="card reveal" id="booking">
+              <div class="eyebrow">02 · The Venue</div>
+              <h3>Agriresort Leano</h3>
+
+            <p><strong>Please book your own accommodation directly 
+              through the venue. Rooms are exclusively for our
+              wedding guests, but each guest is responsible for
+              arranging their own booking.</strong></p>
+            
             <p>The entire programme will take place on the same property.</p>
             <p>There is accommodation reserved for a majority of guests at the venue, for two nights. The venue furthermore connects you with AirBnBs and accomodations exclusively reserved for our guests, a short drive into town.</p>
             <p>Let the venue know if you would like a room for two, three, four or five guests, if you plan to share a room with friends.</p>
